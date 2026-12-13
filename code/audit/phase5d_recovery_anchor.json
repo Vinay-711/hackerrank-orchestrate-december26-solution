@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "d7c30f3024744adf00f9ced2829c0de18811fcfa5aaf6d68634ff64d9fd93a95",
+  "initial_attempt": [
+    "7047a940480f5aac5c03b8e15528e91c8830780d7961732d1f61d039f6976116",
+    "{\"call\":\"7047a940480f5aac5c03b8e15528e91c8830780d7961732d1f61d039f6976116\",\"case\":\"w1.case_12.gpt-6.2-sol.interpret\",\"input_bound\":11234,\"kind\":\"initial\",\"model\":\"gpt-6.2-sol\",\"output_bound\":2600}",
+    "10817/200000",
+    "{\"cached_input\":0,\"ordinary_input\":268,\"output\":1837,\"write_input\":1940}",
+    "5939/250000"
+  ],
+  "inputs": {
+    "case_107": "bf0fdfe7b2c4362f229149014e50a320110deb21a8f004af06ba1f5bd7c3df24",
+    "case_12": "c40960a2eb135b70e48004d9efaec864c52e8f9de98139d4e32270e7de973e8d",
+    "case_219": "28c26e1cbd1e75aa143edec2592c13fd2623f768bd7cbe5be8fb697c0974752b",
+    "case_36": "6838885c0bbff5344a08df9009d2487f6e955861ac55f069100b548b9290e7fa",
+    "case_38": "9a72d131920785a447efb8d296c969d393dacafdf4e20ad47923e992ddd0d5f8",
+    "case_82": "5c61f1ab5cbd39cf7643b114a71982ec852570ab2af2a33ab791233e727c0dd7"
+  },
+  "original_signature": "110209049c1fc6af3ba00bbeaed997376ef6bcfbf17cc92fe6978134730fa24a",
+  "request_hash": "2b4b975cb9c678aa48ca7671548343b58c4f5c3fd0975e389413999b8252d528"
+}

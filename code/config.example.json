@@ -1,0 +1,32 @@
+{
+  "saved_stages": "evaluation/traces",
+  "destination": "../reproduced",
+  "model": "gpt-6.2-sol",
+  "network_required": false,
+  "limits": {
+    "assess0": [
+      11500,
+      750,
+      2900,
+      270
+    ],
+    "interpret": [
+      26000,
+      1800,
+      2600,
+      1150
+    ],
+    "recommend": [
+      17000,
+      1500,
+      4100,
+      950
+    ],
+    "vision0": [
+      13000,
+      750,
+      6300,
+      425
+    ]
+  }
+}

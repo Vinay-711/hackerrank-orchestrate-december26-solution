@@ -1,0 +1,16 @@
+{
+  "assessment": [
+    "w1.case_12.gpt-6.2-sol.assess0",
+    "bdcb32e65743cef047bf6aab5af67873746f92a4b407dbb92437011131d9bc67",
+    "{\"call\":\"bdcb32e65743cef047bf6aab5af67873746f92a4b407dbb92437011131d9bc67\",\"case\":\"w1.case_12.gpt-6.2-sol.assess0\",\"input_bound\":21082,\"kind\":\"initial\",\"model\":\"gpt-6.2-sol\",\"output_bound\":2600}",
+    "15741/200000",
+    "{\"cached_input\":0,\"ordinary_input\":125,\"output\":1652,\"write_input\":4486}",
+    "5597/200000"
+  ],
+  "raw_result_sha256": "73341f5c2b2af2217d24e01554736e941836f60bb76413e27a2587f006dd9541",
+  "request_hash": "e8dec55852209455e600fa02fc3254c71b04358b29cec0db088ff3c9f143dc3d",
+  "terminal_checkpoints": {
+    "wave1-recovery-001.json": "f12c705d1bb4ec910f8a968f034bc762e29b38a63f8470fab93e4d9de475e5c7",
+    "wave1-recovery-002.json": "408f452501d432c9efa1549070166738fb6014af2470d94b071693851480269a"
+  }
+}

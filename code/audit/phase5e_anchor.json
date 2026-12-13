@@ -1,0 +1,18 @@
+{
+  "calls_hash": "6c7ad54c7609fcef21b441824488079ceba5cbb54d5fe3892eaf706b6876d56f",
+  "inputs": {
+    "case_12": "c40960a2eb135b70e48004d9efaec864c52e8f9de98139d4e32270e7de973e8d",
+    "case_13": "59dd60987c2b8b41061c4b2817907f81f84cf6212e8c6f64d74e72c3dc0e6676",
+    "case_35": "8d056a6f322766cb6ebc9d24c5f9d0619e7f1cdc6bc602d0c8732e75a8c1f646"
+  },
+  "responses_hash": "7be04b55aa937ce2c1761fc7328d59f2305b65b1a5cce7fd214fa050382e4f4d",
+  "terminal_files": {
+    "wave1-followup-v2-result.json": "504de7fc735e7939299654f68c8c5f4683995031c0e7713a3676a6f4c49fefcf",
+    "wave1-followup-v2-started.json": "6e83806fc2456e88a69b37f1ece4f61657cc9c3a7692845faaf6c0a1ea8ecf0f",
+    "wave1-followup-v3-result.json": "c84d61c195ecdcb2c9dbd5e87dde50bc6af5d68f8dc2ea57f2b215ec64cf37a4",
+    "wave1-followup-v3-started.json": "d7aeac1665342abeb189ea533644bc3317c59f6f047f901f088b1c4788061c27",
+    "wave1-recovery-001.json": "f12c705d1bb4ec910f8a968f034bc762e29b38a63f8470fab93e4d9de475e5c7",
+    "wave1-recovery-002.json": "408f452501d432c9efa1549070166738fb6014af2470d94b071693851480269a",
+    "wave1.json": "d7c30f3024744adf00f9ced2829c0de18811fcfa5aaf6d68634ff64d9fd93a95"
+  }
+}

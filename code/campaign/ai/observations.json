@@ -1,0 +1,481 @@
+{
+  "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": {
+    "c6560f3802311e5d2fbabd4168bd84e8a4bc32168565977d3faf1c524342400a": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Amul storefront. The footer identifies Waluj Mahanagar, Sambhajinagar."
+    },
+    "dbd401363c98160919e70c22217cf01bbdd63388a66ae2fbbf994c00e2777d1f": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.76
+      ],
+      "feature": "The top crop retains the storefront and slogan while removing the address footer."
+    }
+  },
+  "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376": {
+    "30c8522b8755771904b73152fbc09057e1c44d553b565c27c4f8bf478f80bca2": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A seated person appears under the headline Cut the bullspend."
+    }
+  },
+  "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f": {
+    "501fd5f139d42960863d24c5f9c86d4736a87823363d448688ffd0d8c5fd821b": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Battle Royale lettering centered on a dark patterned graphic."
+    }
+  },
+  "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1": {
+    "47f32716271727c1c5972a38cc102de07c79fc2c5aafcfc9d232dc253440879c": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Football team marks and a phone lineup appear beside a football prize graphic."
+    }
+  },
+  "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268": {
+    "33273f80ac7c953e4dffa2750ed2ebe24c45d6156d4fc27115748a4a2453069f": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A woman at a table under the Cut the bullspend headline."
+    }
+  },
+  "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": {
+    "cd1cef7d21796231c040c9ae1341879f0a93636dfc98e5a9ef97ef6d6aea5d06": {
+      "timestamp_us": 400000,
+      "position": 1,
+      "crop": null,
+      "feature": "Forward-facing runner outdoors wearing dark training gear."
+    },
+    "b5e1fe2b43c1f196bde7cf67287f3e168f773244bdb44bd90fc2a91959d81a18": {
+      "timestamp_us": 4366667,
+      "position": 1,
+      "crop": null,
+      "feature": "Front view of an outdoor runner in motion on a sunny street."
+    },
+    "14504d1a2d316ff56a4016099658b65aca77ea5595274904b74230c02c049391": {
+      "timestamp_us": 33733333,
+      "position": 1,
+      "crop": null,
+      "feature": "Side-on view of a blue open-ear clip on the wearer's ear outdoors."
+    }
+  },
+  "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": {
+    "25ca721e30d27521bd41c04c406e22140c1e912f2ea610af70e4e4726dc82097": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Clearer ownership headline above a spend breakdown. The subheading names team, project or key."
+    }
+  },
+  "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53": {
+    "1f2798a039ad371f5fd5d7ba7de6abe83a3127ab23d08843d85a1030a8cb30ec": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "The artwork says Trace changes by provider and model above an AI token spend panel."
+    }
+  },
+  "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643": {
+    "5a5ac34ebfe306c5d5d2927cb603827898c9482f763ac34d60a0aa9ecae6b1ef": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "White shoe with a light upper and a contrasting dark Swoosh."
+    }
+  },
+  "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b": {
+    "76e503efb3ec893f9432717bfe5c757f964766173d13e62e9e0b7f14171ff665": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "All-black shoe in side profile on a white background."
+    }
+  },
+  "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": {
+    "9f36eb8c23ef60865c1ed4fdbe7b55146f918f649bac0a09ddbf10a6e2c65a59": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "A blonde train rider in yellow reaches towards a bag."
+    },
+    "313463a96b6693a66f02bb7b80c73e6f5e19f26e2ed7acecafe4657b05d96b40": {
+      "timestamp_us": 3086420,
+      "position": 1,
+      "crop": null,
+      "feature": "A train rider in yellow is visibly holding a wrapped bar in the carriage."
+    }
+  },
+  "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": {
+    "46bd17b042101a8f06ebf964114a3c827dae74e40fa3622fd166dee433091164": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "Opening close-up of a Salted Caramel Creme wrapper held horizontally."
+    }
+  },
+  "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705": {
+    "f62d0ad21a2e95dce0add780591fea598b44e5b8ccae1e25dbf6a35a9221fa44": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A dark device shown front and back on white."
+    }
+  },
+  "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291": {
+    "80e4f7d6957dd97cdf0c45f4497265b7fdc88e4d6d215dd0b88cbc6cd2f51849": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A light silver device shown front and back on white."
+    }
+  },
+  "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578": {
+    "d0915690490fcabcd9251006361f99ec4ee99f077bb787b04470db8e4619737c": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "One cocoa-topped cup with a separate ingredient inset labeled Da Hong Pao tea."
+    }
+  },
+  "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac": {
+    "f96e8caf4354f9b3b644836aa17616f5477f0f55e97a1adf385df320d3c28735": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Two matcha presentations together, including a green-topped cup."
+    }
+  },
+  "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": {
+    "97c9feacd328e58aafdb7bdb2b1780bb00d6f008cf7f50202eba715459c6b453": {
+      "timestamp_us": 2600000,
+      "position": 1,
+      "crop": null,
+      "feature": "The group chat problem appears above an unfinished shift schedule prompt."
+    },
+    "a68a8ae353983618b1c08564aa31300698c36e427dcada583dfe55d03814a28e": {
+      "timestamp_us": 10000000,
+      "position": 1,
+      "crop": null,
+      "feature": "Populated weekly shift schedule under One schedule the whole team can see."
+    }
+  },
+  "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": {
+    "23e2a7a1f9a8910dfb8b2bf6ffc0e89bdcd5c32c79855bd81e6d97e1c03760c5": {
+      "timestamp_us": 1700000,
+      "position": 1,
+      "crop": null,
+      "feature": "Same phones. New plan. appears on blue without a displayed price."
+    },
+    "230ffaaa3c85b3db3e4c913a3554bd7e5f683a3cfd465f14342c436cc1b5b7b8": {
+      "timestamp_us": 10000000,
+      "position": 1,
+      "crop": null,
+      "feature": "The starting price is $25 per line per month with a four-line qualifier."
+    }
+  },
+  "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221": {
+    "f4b6c1f8f64214fc0d9142de146af2b30a8fcafd55a6df74d8131416ca1ef1ad": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Close-up of a black Apple Watch with a red display."
+    }
+  },
+  "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3": {
+    "90535894ee587967137b634c58af95cd386679d91d20448975f7b10a48aa62d7": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "AirPods Max 2 title above light over-ear headphones."
+    }
+  },
+  "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": {
+    "062cfa1c66756164903bb9f8596eb3cac82b24c24ea64ce70cf50cf31e8f1a04": {
+      "timestamp_us": 3040000,
+      "position": 1,
+      "crop": null,
+      "feature": "A presenter holds a purple gift message board under the Postal Service sign at the booth."
+    }
+  },
+  "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55": {
+    "744b167886272c945d34fb542b924584b15dd38c4bbaeb45de035f9852b7c40e": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Two people pose beside a speaker in a styled interior."
+    }
+  },
+  "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef": {
+    "8ffd6b5c54f2e4d20a0ccc767f49430ac65b4c4b02cb67c3ed41103f6d6d1deb": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A person holds a phone in a purple-lit room."
+    }
+  },
+  "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b": {
+    "f99ee14974b611e3c3d164e5f2670aab6a2de681628fba47bdb3a9375a0e8043": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "White van with the generic Renault Kangoo Van title."
+    }
+  },
+  "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae": {
+    "fca308efdee3ccef25a66504300fdfaf86c0f3a7e0ba7e750728b4dac933b750": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "White van under the explicit Renault Kangoo E-Tech Electric title."
+    }
+  },
+  "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d": {
+    "a893445b0c78aeb306f1a2a76c976b30fbd61916c4946836a05ad8a4ab75ea7d": {
+      "timestamp_us": 5960000,
+      "position": 1,
+      "crop": null,
+      "feature": "Two cans in a festive sleigh."
+    }
+  },
+  "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690": {
+    "defc2fc543336e6056347e9151c1c6843b30e3c93191077e06087be7afbf0428": {
+      "timestamp_us": 5960000,
+      "position": 1,
+      "crop": null,
+      "feature": "Two cans in a festive sleigh."
+    }
+  },
+  "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009": {
+    "1d6678f851bb4b5726a5c4240f01bf6aa418b72b46a3c9977a53af82f5ab84ff": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "The Stack Leatherette gallery opens with several case colors."
+    }
+  },
+  "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953": {
+    "1525129232801b9807e7231ec48bea61fd6b8939c209b5bbb95864e3062de903": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A real hand holds the dark-red phone case with a visible camera cutout."
+    },
+    "1525129232801b9807e7231ec48bea61fd6b8939c209b5bbb95864e3062de903@3": {
+      "timestamp_us": null,
+      "crop": null,
+      "position": 3,
+      "feature": "A hand holds a dark-red case with a visible camera cutout."
+    }
+  },
+  "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": {
+    "d6b3adaa2bc03296473890cc1dbd4b5a5917954a7742b052bdce4ebae885d6c8": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "The cast-led opening carries the Samsung presents introduction."
+    },
+    "03182e97e93ab174304b27eb025d6ee8aa234a518a09980ef6224671f2a33d0d": {
+      "timestamp_us": 10010010,
+      "position": 1,
+      "crop": null,
+      "feature": "The open phone screen is explicitly labeled Quick Share."
+    }
+  },
+  "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": {
+    "622ad99403d05908c9d469525d3cf6e4b8bdae680522f8c288cb41d21f1142b1": {
+      "timestamp_us": 5000000,
+      "position": 1,
+      "crop": null,
+      "feature": "A pickup-time selector is shown under Pick the time that works for you."
+    },
+    "a18ca933a46f06388740711eac9c20acb7eb4da4e6fb52f587167b43da9fd811": {
+      "timestamp_us": 3866667,
+      "position": 1,
+      "crop": null,
+      "feature": "Order ahead in the app appears over a phone user."
+    },
+    "5e00469badf68f7136c5dcc31515f697abb34079d0c2d3ff1839d2cd62f335de": {
+      "timestamp_us": 3966667,
+      "position": 1,
+      "crop": null,
+      "feature": "Order ahead in the app appears over a phone user."
+    }
+  },
+  "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc": {
+    "bcb18b79588d1b454cea41bd6cf8e390785373c24807896c6df0c2b08f9a83d8": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "The general guide cover reads Platform Engineering Guide and references API sprawl."
+    }
+  },
+  "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24": {
+    "aaeecddf11ab183cc4eeaf4815b82f2a11eade8918f901304bfd307ea48b1abc": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "The cover names Platform Engineering for Financial Services."
+    }
+  },
+  "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": {
+    "613994c54e5c47c7f903c6473f936cbed15c602c1fa00c846f32288a115537fe": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "Presenter in a green sweater at a bare table with the laptop out of frame."
+    }
+  },
+  "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": {
+    "148589fb24833c94c0087f9cc44e90ab59ccf073b98ce420840d1dac76a30d1b": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "Opening shot shows the seated presenter behind an open laptop."
+    }
+  },
+  "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": {
+    "16c9049a51236959ea287d1aa63be1a4c793cb7b6932a57924d0385eb376f787": {
+      "timestamp_us": 5000000,
+      "position": 1,
+      "crop": null,
+      "feature": "The New automation setup dialog displays trigger fields for time and day."
+    },
+    "f027a4c2296a56dd378263b55f6700d1af177bec91699e64cf03608200dd0c89": {
+      "timestamp_us": 11566667,
+      "position": 1,
+      "crop": null,
+      "feature": "A generated release notes draft displays its Highlights section."
+    }
+  },
+  "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde": {
+    "9cd33d4507cf23c5b9c30d7cd730f64aea270335b1f2792977fcb79c85a84abe": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A person unloads a van with an illuminated cargo area under Clock in, fully charged."
+    }
+  },
+  "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f": {
+    "428ed7ada1fce174e54a955af590d8484d611fd9d527ef3df800576b34c060a7": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "An orange pickup truck above a 72-hour test drive invitation."
+    }
+  },
+  "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6": {
+    "ec4e326eb874973d1d655eff376cd556fd2c8f0e997ae2b0a097bdc8dbda0c60": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Two close-ups show the blue open-ear sport earbuds on the wearer."
+    }
+  },
+  "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108": {
+    "09529fcede3596d697f6addd9ed2d81ed1af1acc0111272309440afcfd621443": {
+      "timestamp_us": 0,
+      "position": 1,
+      "crop": null,
+      "feature": "Light blue headphones beside earbuds and the Coastal Collection title."
+    }
+  },
+  "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": {
+    "e1ce6136f896d6a4119ebf2dd4dc9d497b78678812531b6a830d1f507b2cb793": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Written anchoring safety headline reads Anchoring furniture keeps homes safer."
+    }
+  },
+  "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929": {
+    "52be3632bda19a5b4d9eca89b5e57201e0c95d358b1bfb363a16f467dff4ef51": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A tilted white dresser with open drawers beside a standing adult."
+    }
+  },
+  "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": {
+    "076ab249ef4fef0569bc7011a15982733b704a485076a17bed6f2127a5248850": {
+      "timestamp_us": 23398398,
+      "position": 1,
+      "crop": null,
+      "feature": "Example checkout displays a payment method list under a green header."
+    }
+  },
+  "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": {
+    "32743de19664cd6671494cef746c5d5b84e544792701f0a7ee31496704d7b639": {
+      "timestamp_us": 20700000,
+      "position": 1,
+      "crop": null,
+      "feature": "Purple title card reads Start selling in minutes with payment links."
+    }
+  },
+  "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46": {
+    "2a20a534424b0a1610e76e235ec1a82153dc5a3e947fa89427522874c3350241": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "A model wears a black polo shirt against a neutral background."
+    }
+  },
+  "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": {
+    "d70612db44cdeb1bb9e780c5a36d57308ddb38f781ab7bce939478ff74908a20": {
+      "timestamp_us": 7716049,
+      "position": 1,
+      "crop": null,
+      "feature": "A shared meal table with a woman and children preparing food."
+    }
+  },
+  "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": {
+    "841b86ba0a03baa391014120db296c487cf47ab203a5e8be19c9d2e32c2748ca": {
+      "timestamp_us": 7716049,
+      "position": 1,
+      "crop": null,
+      "feature": "Solo kitchen-counter shot of a man holding a cup."
+    }
+  },
+  "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3": {
+    "d4b970339ab0fe9ad1c172fc623942f4dc3ccff0cdc2b6f3bce6b59297e2062f": {
+      "timestamp_us": 10010010,
+      "position": 1,
+      "crop": null,
+      "feature": "Dollhouse bedroom and bathroom play scenes."
+    }
+  },
+  "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317": {
+    "abfa145c16d3dd9f30c61f73b2f2484fd749a91b1427d11093cb4a0262c3a3f1": {
+      "timestamp_us": 15000000,
+      "position": 1,
+      "crop": null,
+      "feature": "A figure stands outside the playset under a red brand banner."
+    }
+  },
+  "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec": {
+    "fba3733a7b5f8ad19b931a5c1160ecde444f05f81a6dbfdffb81abde259eeb35": {
+      "timestamp_us": null,
+      "position": 1,
+      "crop": null,
+      "feature": "Amul storefront with a Parbhani address under a red location pin."
+    }
+  },
+  "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": {
+    "25157664b89d28f9243ec93485f3f101e76e95dde6c1a225cd6d233a574a6129": {
+      "timestamp_us": 640000,
+      "position": 1,
+      "crop": null,
+      "feature": "Purple graphic with the gift promise Send a free gift secretly to someone special and the Search Cadbury Secret Santa line."
+    }
+  }
+}

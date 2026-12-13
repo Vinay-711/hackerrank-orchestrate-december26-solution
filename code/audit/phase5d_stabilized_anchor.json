@@ -1,0 +1,18 @@
+{
+  "assessment": [
+    "w1.case_12.gpt-6.2-sol.assess0_reference_v2",
+    "37d0467527c5055d68bf1fd1f131bed133dc8003cf1e6a5538d82b5bd9b25793",
+    "{\"call\":\"37d0467527c5055d68bf1fd1f131bed133dc8003cf1e6a5538d82b5bd9b25793\",\"case\":\"w1.case_12.gpt-6.2-sol.assess0_reference_v2\",\"input_bound\":20106,\"kind\":\"initial\",\"model\":\"gpt-6.2-sol\",\"output_bound\":2600}",
+    "15253/200000",
+    "{\"cached_input\":0,\"ordinary_input\":192,\"output\":1181,\"write_input\":5014}",
+    "24729/1000000"
+  ],
+  "raw_result_sha256": "1f53739fcb1ec500b585098988b2bab3bb9f149fe3c923efe509356a47d9a630",
+  "request_hash": "e1106312ea0bd1a2d104e287534d46885a16d13e87392a4d58b4b08abe75fc29",
+  "terminal_checkpoints": {
+    "wave1-followup-v2-result.json": "504de7fc735e7939299654f68c8c5f4683995031c0e7713a3676a6f4c49fefcf",
+    "wave1-followup-v2-started.json": "6e83806fc2456e88a69b37f1ece4f61657cc9c3a7692845faaf6c0a1ea8ecf0f",
+    "wave1-recovery-001.json": "f12c705d1bb4ec910f8a968f034bc762e29b38a63f8470fab93e4d9de475e5c7",
+    "wave1-recovery-002.json": "408f452501d432c9efa1549070166738fb6014af2470d94b071693851480269a"
+  }
+}

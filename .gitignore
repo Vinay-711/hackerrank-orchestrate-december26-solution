@@ -1,0 +1,28 @@
+# Participant inputs, local records and generated submissions
+/dataset
+/agent-trace/
+/log.txt
+*.zip
+*.csv
+*.jsonl
+/submission-*/
+/reproduced*/
+/code/evaluation/
+/code/reports/
+/code/research/*.json
+/code/research/*.md
+
+# Local environments, caches and secrets
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.env*
+*.pyc
+*.sqlite*
+*.db*
+*.pem
+*.key
+*.log
+.DS_Store
